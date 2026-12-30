@@ -15,28 +15,51 @@ A lightweight, native **GNOME Shell Wayland** extension that renders authentic a
 
 ## Requirements
 
-- **GNOME Shell 50** (tested on Ubuntu 26.04 LTS Wayland).
+- **GNOME Shell 50** (tested on Ubuntu 26.04 LTS Wayland). Check yours with:
+  ```bash
+  gnome-shell --version
+  ```
 - **Optional recommended font** for crisp half-width Japanese katakana (Cairo falls back automatically if unavailable):
-  - Ubuntu / Debian: `sudo apt install fonts-noto-cjk`
-  - Fedora: `sudo dnf install google-noto-sans-cjk-jp-fonts`
+  - Ubuntu / Debian: `sudo apt install -y fonts-noto-cjk`
+  - Fedora: `sudo dnf install -y google-noto-sans-cjk-jp-fonts`
   - Arch Linux: `sudo pacman -S noto-fonts-cjk`
 
 ## Installation
 
-### Option 1: From a Release ZIP
-Download the latest `matrix-rain@naveen-anandhan.github.io.shell-extension.zip` from [Releases](https://github.com/naveen-anandhan/matrix-rain-gnome-extension/releases) and install it with:
+### Quick Install (Copy & Paste)
+
+Run these commands in your terminal on **Ubuntu / GNOME Shell 50**:
 
 ```bash
+sudo apt install -y fonts-noto-cjk && \
+curl -LO https://github.com/naveen-anandhan/matrix-rain-gnome-extension/releases/download/v1.0.0/matrix-rain@naveen-anandhan.github.io.shell-extension.zip && \
 gnome-extensions install --force matrix-rain@naveen-anandhan.github.io.shell-extension.zip
 ```
 
-Then **log out and log back in** (required on Wayland for GNOME Shell to discover a new extension) and enable it:
+*(On Fedora or Arch, skip the `sudo apt` line and install the font package from [Requirements](#requirements) instead. `gnome-extensions install` compiles the settings schema automatically on GNOME 44+.)*
+
+Then **log out and log back in** (required on Wayland for GNOME Shell to discover a newly installed extension), and enable it:
 
 ```bash
 gnome-extensions enable matrix-rain@naveen-anandhan.github.io
 ```
 
-### Option 2: Build from Source
+*(Optional clean-up: `rm matrix-rain@naveen-anandhan.github.io.shell-extension.zip`)*
+
+### Option 2: From a Downloaded Release ZIP
+
+1. Download `matrix-rain@naveen-anandhan.github.io.shell-extension.zip` from [Releases](https://github.com/naveen-anandhan/matrix-rain-gnome-extension/releases).
+2. Install it from the folder where you downloaded it (usually `~/Downloads`):
+   ```bash
+   cd ~/Downloads
+   gnome-extensions install --force matrix-rain@naveen-anandhan.github.io.shell-extension.zip
+   ```
+3. **Log out and log back in**, then enable it:
+   ```bash
+   gnome-extensions enable matrix-rain@naveen-anandhan.github.io
+   ```
+
+### Option 3: Build from Source
 
 ```bash
 git clone https://github.com/naveen-anandhan/matrix-rain-gnome-extension.git
@@ -45,7 +68,15 @@ gnome-extensions pack --extra-source=renderer.js --schema=schemas/org.gnome.shel
 gnome-extensions install --force matrix-rain@naveen-anandhan.github.io.shell-extension.zip
 ```
 
-Log out and log back in, then run `gnome-extensions enable matrix-rain@naveen-anandhan.github.io`.
+**Log out and log back in**, then run:
+
+```bash
+gnome-extensions enable matrix-rain@naveen-anandhan.github.io
+```
+
+### GNOME Extensions Website
+
+Submitted to `extensions.gnome.org` (pending review): [Matrix Rain Live Wallpaper](https://extensions.gnome.org/extension/12556/matrix-rain-live-wallpaper/). Once approved, anyone will be able to install it with one click from the website or **Extension Manager**.
 
 ## Settings
 
