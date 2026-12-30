@@ -1,0 +1,8 @@
+.matrix-indicator-label {
+    color: #00ff55;
+    font-family: "Noto Sans Mono CJK JP", monospace;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 0 4px;
+    text-shadow: 0 0 6px rgba(0, 255, 85, 0.75);
+}

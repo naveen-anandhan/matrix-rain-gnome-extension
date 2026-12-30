@@ -1,0 +1,10 @@
+{
+  "uuid": "matrix-rain@naveen-anandhan.github.io",
+  "name": "Matrix Rain Live Wallpaper",
+  "description": "Native Wayland Matrix digital rain live wallpaper rendered behind windows and desktop icons with glowing half-width katakana streams, depth layers, CRT scanlines, multi-monitor support, and live settings. Works best with the Noto Sans Mono CJK JP font installed (falls back automatically otherwise).",
+  "shell-version": [
+    "50"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.matrix-rain",
+  "url": "https://github.com/naveen-anandhan/matrix-rain-gnome-extension"
+}
